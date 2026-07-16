@@ -1,0 +1,2 @@
+- adicionar asteriscos em campos obrigatórios
+
